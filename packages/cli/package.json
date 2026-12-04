@@ -23,7 +23,7 @@
     "postinstall": "node ./scripts/postinstall.mjs"
   },
   "dependencies": {
-    "@cursor/sdk": "^1.0.13",
+    "@cursor/sdk": "^1.5.4",
     "@modelcontextprotocol/sdk": "^1.11.2",
     "commander": "^13.1.0",
     "execa": "^9.5.2",
