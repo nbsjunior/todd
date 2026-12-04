@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@cursor/sdk": "^1.0.13",
-    "@modelcontextprotocol/sdk": "^1.11.2",
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "commander": "^13.1.0",
     "execa": "^9.5.2",
     "js-yaml": "^4.1.0",
